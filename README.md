@@ -87,6 +87,7 @@ and its own tests.
 - [FAQ](#faq)
 - [Development and releasing](#development)
 - [Disclaimer](#disclaimer)
+- [Support](#support)
 
 ## Why not Playwright, Puppeteer or Selenium?
 
@@ -464,6 +465,11 @@ rules of every community you post in, and the law where you live. Don't use it f
 posting, fake engagement or accounts you don't control. Tabrelay is not affiliated with any of
 the sites its scripts work with. Sites change: scripts can break, misbehave, or get an account
 limited or banned. The full text is in [DISCLAIMER.md](DISCLAIMER.md).
+
+## Support
+
+Tabrelay is free and MIT-licensed. If it saves you time and you'd like to say thanks, you can
+[buy me a coffee or send Bitcoin](https://zexa.se/support). Stars, bug reports and ideas help just as much.
 
 ## Licence
 
