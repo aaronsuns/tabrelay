@@ -469,7 +469,7 @@ limited or banned. The full text is in [DISCLAIMER.md](DISCLAIMER.md).
 ## Support
 
 Tabrelay is free and MIT-licensed. If it saves you time and you'd like to say thanks, you can
-[buy me a coffee or send Bitcoin](https://zexa.se/support). Stars, bug reports and ideas help just as much.
+[buy me a coffee or send Bitcoin](https://zexa.se/support?ref=gh-tabrelay). Stars, bug reports and ideas help just as much.
 
 ## Licence
 
